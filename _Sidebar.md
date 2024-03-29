@@ -5,8 +5,5 @@
 ***
 
 # [Home](https://github.com/ItsTato/grapes/wiki)
-
-***
-
 # Classes
-## [GrapesDatabase](https://github.com/ItsTato/grapes/wiki/GrapesDatabase)
+### [GrapesDatabase](https://github.com/ItsTato/grapes/wiki/GrapesDatabase)
