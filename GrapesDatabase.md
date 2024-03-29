@@ -24,4 +24,4 @@ has\_table | Returns True or False depending on if the table name provided exist
 insert\_into | Insert values into a table | *str* `table_name`, *tuple[any,...]* `values` | 
 get\_all | Gets all data from a table | *str* `table_name` | *list[Union[tuple[any,...],None]]* `values`
 get\_where | Gets the first occurrence of something in a table | *str* `table_name`, *str* `column_name`, *any* is_equal_to | *Union[tuple[any,...],None]* `occurrence`
-get\_all\_where | Gets all occurrences of something in a table | *str* `table_name`, *str* `column_name`, *any* is_equal_to | *list[Union[tuple[any,...],None]]
+get\_all\_where | Gets all occurrences of something in a table | *str* `table_name`, *str* `column_name`, *any* is_equal_to | *list[Union[tuple[any,...],None]]* `occurrences`
