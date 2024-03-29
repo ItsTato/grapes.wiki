@@ -1,8 +1,6 @@
 # Class
 **GrapesDatabase()** (`from grapes import GrapesDatabase`)
 
-***
-
 # Data Structure
 It uses a simple data storing structure, which goes as follows:
 
