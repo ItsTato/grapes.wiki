@@ -4,9 +4,9 @@
 
 ***
 
-# [Home](https://github.com/ItsTato/grapes/wiki)
-# [Classes](https://github.com/ItsTato/grapes/wiki/Classes)
-### [Table](https://github.com/ItsTato/grapes/wiki/Table)
+# [Home](https://github.com/ItsTato/grapes/wiki#)
+# [Classes](https://github.com/ItsTato/grapes/wiki/Classes#)
+### [Table](https://github.com/ItsTato/grapes/wiki/Table#)
 - [Class Methods](https://github.com/ItsTato/grapes/wiki/Table#class-methods)
 - [Class Properties](https://github.com/ItsTato/grapes/wiki/Table#class-properties)
 ### [GrapesDatabase](https://github.com/ItsTato/grapes/wiki/GrapesDatabase#)
