@@ -1,7 +1,6 @@
-# Class
-**GrapesDatabase()** (`from grapes import GrapesDatabase`)
+# GrapesDatabase
 
-# Data Structure
+## Data Structure
 It uses a simple data storing structure, which goes as follows:
 
 > /data -- **Base data directory**
@@ -12,7 +11,7 @@ It uses a simple data storing structure, which goes as follows:
 > > >
 > > > /data/tables/{table}.grape -- **Table file**
 
-# Class Methods
+## Class Methods
 
 Method | What is this? | Arguments | Returns
 ---|---|---|---
