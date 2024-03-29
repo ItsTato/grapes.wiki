@@ -5,7 +5,7 @@
 ***
 
 # [Home](https://github.com/ItsTato/grapes/wiki)
-## Classes
+## [Classes](https://github.com/ItsTato/grapes/wiki/Classes)
 ### [GrapesDatabase](https://github.com/ItsTato/grapes/wiki/GrapesDatabase)
 - [Class](https://github.com/ItsTato/grapes/wiki/GrapesDatabase#Class)
 - [Data Structure](https://github.com/ItsTato/grapes/wiki/GrapesDatabase#data-structure)
