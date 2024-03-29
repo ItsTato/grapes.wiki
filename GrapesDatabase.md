@@ -20,6 +20,8 @@ Method | What is this? | Arguments | Returns
 force\_reload | Calls `__generate_files` and `__update_definition` |  | 
 create\_table | Creates a new table in the database | *grapes.Table* `table` | 
 delete\_table | Deletes a table in the database (will error if it does not exist) | *str* `table_name` |
-has\_table | Returns True or False depending on if the table name provided exists in the database | *str* `table_name` | *bool*
+has\_table | Returns True or False depending on if the table name provided exists in the database | *str* `table_name` | *bool* `exists?`
 insert\_into | Insert values into a table | *str* `table_name`, *tuple[any,...]* `values` | 
 get\_all | Gets all data from a table | *str* `table_name` | *list[Union[tuple[any,...],None]]* `values`
+get\_where | Gets the first occurrence of something in a table | *str* `table_name`, *str* `column_name`, *any* is_equal_to | *Union[tuple[any,...],None]* `occurrence`
+get\_all\_where | Gets all occurrences of something in a table | *str* `table_name`, *str* `column_name`, *any* is_equal_to | *list[Union[tuple[any,...],None]]
