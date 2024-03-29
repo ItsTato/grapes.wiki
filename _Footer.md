@@ -1,4 +1,4 @@
 **The Grapes Database**
-# Useful Links
+# Browsing
 
 Lost? Go back to the [homepage](https://github.com/ItsTato/grapes/wiki)!
