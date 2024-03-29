@@ -2,7 +2,7 @@
 
 **Grapes** is powered by its community!
 
-Feel free to join the [Discord server](https://discord.gg/SqdNj5mYn5)!
+Feel free to join our [Discord server](https://discord.gg/SqdNj5mYn5)!
 
 ***
 
