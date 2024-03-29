@@ -1,5 +1,5 @@
-# The Default Database Class
-**GrapesDatabase** (`from grapes import GrapesDatabase`) is the standard class in grapes.
+# Class
+**GrapesDatabase()** (`from grapes import GrapesDatabase`)
 
 ***
 
