@@ -16,9 +16,9 @@ It uses a simple data storing structure, which goes as follows:
 
 ## Class Methods
 
-Method | What is this? | Arguments (Optional arguments have a "default" specified) | Returns
+Method | What is this? | Arguments | Returns
 ---|---|---|---
-\_\_init\_\_ | Class initializer. | *str* `data_directory` default: `/data` | 
+\_\_init\_\_ | Class initializer. | *str* `data_directory` defaults to: `/data` | 
 \_\_generate\_files | Generates files based on the `dir_structure` passed | *dict* `dir_structure` | 
 \_\_update_definition | Reads the contents of the `definition.bin` file and updates internal `self.__tables` |  | 
 \_\_upgrade_definition | Writes the internal `self.__tables` into the `definition.bin` file. |  | 
