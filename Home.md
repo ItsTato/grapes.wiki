@@ -1,4 +1,4 @@
-# So what is this "grapes thing anyways?
+# So what is this "grapes" thing anyways?
 Grapes is a poorly-written, self-proclaimed "database" made entirely using only Python 3.10 out of all things.
 
 Grapes comes with many types of databases:
