@@ -1,4 +1,4 @@
-**The Grapes Database**
+**The Grapes Database Wiki**
 
 **Grapes** is powered by its community!
 
