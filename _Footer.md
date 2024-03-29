@@ -1,4 +1,4 @@
-**The Grapes Database**
+**The Grapes Database Wiki**
 # End of Page
 
 Lost? Go back to the [homepage](https://github.com/ItsTato/grapes/wiki)!
