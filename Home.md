@@ -1,3 +1,6 @@
+# Need further help?
+Feel free to join us in our [community server](https://discord.gg/SqdNj5mYn5)!
+
 # So what is this "grapes" thing anyways?
 Grapes is a poorly-written, self-proclaimed "database" made entirely using only Python 3.10 out of all things.
 
