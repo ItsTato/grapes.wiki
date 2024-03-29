@@ -1,5 +1,5 @@
 ## Data Structure
-It uses a simple data storing structure, which goes as follows:
+Grapes uses a simple data storing structure, which goes as follows:
 
 > /data -- **Base data directory**
 > >
