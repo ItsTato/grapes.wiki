@@ -12,7 +12,7 @@ Grapes comes with many types of databases:
 - Next, the **InMemoryGrapesDatabase** (also referred to as _Chrome_) inherits from the [GrapesDatabase](https://github.com/ItsTato/grapes/wiki/GrapesDatabase#) class but makes a few key changes:
 
   1. All data is stored in ram instead of accessing the files it needs every request.
-  2. Data is written periodically (as defined by the **write_rate** property in it's **__init__()** function.
+  2. Data is written periodically (as defined by the **write_rate** property in it's **\_\_init\_\_()** function.
   3. Only modified data is written (the definition file is also updated a lot more frequently)
   4. Outsider modifications will not be considered when performing a get request on the data.
   
