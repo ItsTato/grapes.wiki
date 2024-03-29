@@ -5,7 +5,7 @@ Parent Module | Class Name (not-bold: module) | Import Statement | Wiki Page
 `grapes.Table` | **Table** | `from grapes import Table` | 
 `grapes.Column` | **Column** | `from grapes import Column` | 
 `grapes.Types` | **Type** | `from grapes import Type` | 
-`grapes.GrapesDatabase` | **GrapesDatabase** | `from grapes import GrapesDatabase` | [Go](https://github.com/ItsTato/grapes/wiki/GrapesDatabase)
+`grapes.GrapesDatabase` | **GrapesDatabase** | `from grapes import GrapesDatabase` | [Open](https://github.com/ItsTato/grapes/wiki/GrapesDatabase)
 `grapes.InMemoryGrapesDatabase` | **InMemoryGrapesDatabase** | `from grapes import InMemoryGrapesDatabase` | 
 | | | | 
 `grapes.Errors.__init__` | Errors | `import grapes.Errors` | 
