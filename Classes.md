@@ -1,5 +1,3 @@
-# Classes
-
 Parent Module | Class Name (not-bold: module) | Import Statement | Wiki Page
 ---|---|---|---
 `grapes.__init__` | grapes | `import grapes` |
