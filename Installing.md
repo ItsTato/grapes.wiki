@@ -14,7 +14,7 @@ import grapes
 
 # Through downloading
 **WARNING:** This will only work in the project it is dropped into (you will have to copy+paste it in every project which uses it.
-**WARNING:** Use [this method](https://github.com/ItsTato/grapes/wiki/Installing#) to prevent that.
+**WARNING:** Use [this method](https://github.com/ItsTato/grapes/wiki/Installing#through-site_packages-insertion) to prevent that.
 Download the `grapes` folder (found at /`src`/ of this GitHub repository) and insert it into your project of choice!
 
 After that, test it out by importing it
