@@ -2,11 +2,11 @@
 Grapes is a poorly-written, self-proclaimed "database" made entirely using only Python 3.10 out of all things.
 
 Grapes comes with many types of databases:
-- The **GrapesDatabase** (otherwise known as _Vanilla_) is a simple database that stores all of it's information in a data directory. It keeps a consistent `definition.bin` file that keeps track of every tables' columns, etc. Each table is a `table.grape` file and information is fetched or written directly from these files as needed. Every set of data is a tuple.
+- The [GrapesDatabase](https://github.com/ItsTato/grapes/wiki/GrapesDatabase#) (otherwise known as _Vanilla_) is a simple database that stores all of it's information in a data directory. It keeps a consistent `definition.bin` file that keeps track of every tables' columns, etc. Each table is a `table.grape` file and information is fetched or written directly from these files as needed. Every set of data is a tuple.
 
 ***
 
-- Next, the **InMemoryGrapesDatabase** (also referred to as _Chrome_) inherits from the **GrapesDatabase** class but makes a few changes:
+- Next, the **InMemoryGrapesDatabase** (also referred to as _Chrome_) inherits from the [GrapesDatabase](https://github.com/ItsTato/grapes/wiki/GrapesDatabase#) class but makes a few key changes:
 
   1. All data is stored in ram instead of accessing the files it needs every request.
   2. Data is written periodically (as defined by the **write_rate** property in it's **__init__()** function.
