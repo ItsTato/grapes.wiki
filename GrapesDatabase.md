@@ -1,0 +1,30 @@
+# The Default Database Class
+**GrapesDatabase** (`from grapes import GrapesDatabase`) is the standard class in grapes.
+
+***
+
+## Data Structure
+It uses a simple data storing structure, which goes as follows:
+
+> /data -- **Base data directory**
+> >
+> > /data/tables -- **Tables directory**
+> > >
+> > > /data/tables/definition.bin -- **Definition file (consistent data)**
+> > >
+> > > /data/tables/{table}.grape -- **Table file**
+
+## Class Methods
+
+Method | What is this? | Arguments (Optional arguments have a "default" specified) | Returns
+---|---|---|---
+\_\_init\_\_ | Class initializer. | *str* `data_directory` default: `/data` | 
+\_\_generate\_files | Generates files based on the `dir_structure` passed | *dict* `dir_structure` | 
+\_\_update_definition | Reads the contents of the `definition.bin` file and updates internal `self.__tables` |  | 
+\_\_upgrade_definition | Writes the internal `self.__tables` into the `definition.bin` file. |  | 
+force\_reload | Calls `__generate_files` and `__update_definition` |  | 
+create\_table | Creates a new table in the database | *grapes.Table* `table` | 
+delete\_table | Deletes a table in the database (will error if it does not exist | *str* `table_name` |
+has\_table | Returns True or False depending on if the table name provided exists in the database | *str* `table_name` | *bool*
+insert\_into | Insert values into a table | *str* `table_name`, *tuple[any,...]* `values` | 
+get\_all | Gets all data from a table | *str* `table_name` | *list[Union[tuple[any,...],None]]* `values`
