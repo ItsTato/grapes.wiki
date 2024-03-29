@@ -2,7 +2,7 @@
 
 Method | What is this? | Arguments | Returns
 ---|---|---|---
-\_\_init\_\_ | Class initializer. | *str* `table_name`, *list[grapes.Column]* `columns` | 
+\_\_init\_\_ | Class initializer | *str* `table_name`, *list[grapes.Column]* `columns` | 
 
 ## Class Properties
 
