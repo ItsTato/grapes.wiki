@@ -14,7 +14,7 @@ Grapes comes with many types of databases:
   1. All data is stored in ram instead of accessing the files it needs every request.
   2. Data is written periodically (as defined by the **write_rate** property in it's **\_\_init\_\_()** function).
   3. Only modified data is written (the definition file is also updated a lot more frequently)
-  4. Outsider modifications will not be considered when performing a get request on the data.
+  4. Outsider modifications to the table files without use of the class or from another instance running on the same directory will not be considered when performing a get request on the data.
   
 This class does not fail to be quite memory hungry, especially the bigger the dataset you are working with is, hence the nickname _Chrome_.
 This class will also be much faster in performing its write and get requests however faces potential data loss if not properly used and especially in case of sudden shut-downs could loose all of the data written to it in the last **120.0s** (depends on the write rate you set).
