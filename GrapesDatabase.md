@@ -1,19 +1,19 @@
 ## Data Structure
 Grapes uses a simple data storing structure, which goes as follows:
 
-> /data -- **Base data directory**
+> `file_loc`/`data_directory` -- **Base data directory**
 > >
-> > /data/tables -- **Tables directory**
+> > `file_loc`/`data_directory`/tables -- **Tables directory**
 > > >
-> > > /data/tables/definition.bin -- **Definition file (consistent data)**
+> > > `file_loc`/`data_directory`/tables/definition.bin -- **Definition file (consistent data)**
 > > >
-> > > /data/tables/{table}.grape -- **Table file**
+> > > `file_loc`/`data_directory`/tables/{table}.grape -- **Table file**
 
 ## Class Methods
 
 Method | What is this? | Arguments | Returns
 ---|---|---|---
-\_\_init\_\_ | Class initializer | *str* `data_directory` defaults to: `/data` | 
+\_\_init\_\_ | Class initializer | *str* `file_loc` (directory where data is stored, pass __file__), *str* `data_directory` defaults to: `/data` | 
 \_\_generate\_files | Generates files based on the `dir_structure` passed | *dict* `dir_structure` | 
 \_\_update_definition | Reads the contents of the `definition.bin` file and updates internal `self.__tables` |  | 
 \_\_upgrade_definition | Writes the internal `self.__tables` into the `definition.bin` file |  | 
