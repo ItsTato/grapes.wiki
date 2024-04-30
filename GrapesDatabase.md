@@ -13,7 +13,7 @@ Grapes uses a simple data storing structure, which goes as follows:
 
 Method | What is this? | Arguments | Returns
 ---|---|---|---
-\_\_init\_\_ | Class initializer | *str* `file_loc` (directory where data is stored, pass __file__), *str* `data_directory` defaults to: `/data` | 
+\_\_init\_\_ | Class initializer | *str* `file_loc` (directory where data is stored, pass \_\_file\_\_), *str* `data_directory` defaults to: `/data` | 
 \_\_generate\_files | Generates files based on the `dir_structure` passed | *dict* `dir_structure` | 
 \_\_update_definition | Reads the contents of the `definition.bin` file and updates internal `self.__tables` |  | 
 \_\_upgrade_definition | Writes the internal `self.__tables` into the `definition.bin` file |  | 
